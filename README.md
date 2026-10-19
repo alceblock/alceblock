@@ -22,7 +22,7 @@ For more:
 
 ### Projects:
 
-* [XAI-banking-compliance](https://github.com/alceblock/XAI-banking-compliance) - Explainable AI (XAI) - XAI auditing framework evaluating a fine-tuned DenseNet-121 architecture on MNIST via multi-modal saliency maps, paired with an inherently transparent quadrant-density Decision Tree.
+* [XAI-banking-compliance](https://github.com/alceblock/XAI-banking-compliance) - Explainable AI (XAI) - XAI auditing framework evaluating a fine-tuned DenseNet-121 architecture on MNIST via multi-modal saliency maps, paired with inherently transparent systems combining a quadrant-density DecisionTree (v1) and a dimensionally reduced, PCA-driven LogisticRegression pipeline (v2).
 * [power-plant-security-augmentation](https://github.com/alceblock/power-plant-security-augmentation) - Generative AI - Advanced pipeline leveraging multi-modal text-to-image synthesis to automatically expand training datasets and structurally improve deep vision classifier robustness under strict data-scarcity constraints.
 * [reinforcement-learning-cybersecurity](https://github.com/alceblock/reinforcement-learning-cybersecurity) - Reinforcement Learning - Advanced network defense simulation engine applying SARSA and Double Deep Q-Network (DDQN) agents within the gym-idsgame environment to automate threat mitigation and safeguard critical healthcare infrastructure.
 * [flower-recognition-agritech](https://github.com/alceblock/flower-recognition-agritech) - Computer Vision - End-to-end computer vision classifier deploying a pre-trained ConvNeXt Tiny architecture with customized multi-layer vocabulary matching to automate fine-grained botanical categorization for smart farming.
