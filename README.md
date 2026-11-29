@@ -2,9 +2,9 @@ New account AI focused.
 
 ### **About Me 🙋**
 
-- 🧑‍💻 AI engineer | ex Blockchain (~~@ freelance~~) and Backend (~~@ [HiWayMedia](https://hiway.media/it)~~) engineer
-- 🚀 currently learning/experimenting/working with ML, Deep Learning and more
-- 🎓 MSc AI Engineering | end September 2026 @ [ProfessionAI](https://www.profession.ai) - BA Philosophy, tech oriented, @ [Milan University](https://www.unimi.it/it)
+- 🧑‍💻 AI engineer | 4+ years as Software Engineer/AI Developer (@ freelance) and Backend Engineer (~~@ [HiWayMedia](https://hiway.media/it)~~)
+- 🚀 Exploring neural architectures, Generative AI, and production-grade MLOps
+- 🎓 MEng AI Engineering | ML & Neural Architectures, Vision, RL, GenAI, Explainability & MLOps Systems @ [ProfessionAI](https://www.profession.ai) - BA Philosophy, tech oriented | Logic, Semantics, Language, Human-Machine Interface @ [Milan University](https://www.unimi.it/it)
 - 📧 Reach me at: alceblockdev@gmail.com 
 - 🏡 Valencia (🇪🇸) ~~Sydney, AUS (🇦🇺)~~ ~~Milan (🇮🇹)~~
 
