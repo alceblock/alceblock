@@ -22,6 +22,7 @@ For more:
 
 ### Projects:
 
+* [RAG-from-scratch](https://github.com/alceblock/rag-from-scratch) - A Retrieval-Augmented Generation (RAG) system built from scratch without relying on high-level frameworks like LangChain. Designed to deeply understand RAG architecture, it covers the complete pipeline from document ingestion, chunking, and semantic embedding generation to vector database retrieval. Ultimately, it enables context-aware prompt construction to generate grounded answers.
 * [XAI-banking-compliance](https://github.com/alceblock/XAI-banking-compliance) - Explainable AI (XAI) - XAI auditing framework evaluating a fine-tuned DenseNet-121 architecture on MNIST via multi-modal saliency maps, paired with inherently transparent systems: a quadrant-density DecisionTree (v1) and a dimensionally reduced, PCA-driven LogisticRegression pipeline (v2).
 * [power-plant-security-augmentation](https://github.com/alceblock/power-plant-security-augmentation) - Generative AI - Advanced pipeline leveraging multi-modal text-to-image synthesis to automatically expand training datasets and structurally improve deep vision classifier robustness under strict data-scarcity constraints.
 * [reinforcement-learning-cybersecurity](https://github.com/alceblock/reinforcement-learning-cybersecurity) - Reinforcement Learning - Advanced network defense simulation engine applying SARSA and Double Deep Q-Network (DDQN) agents within the gym-idsgame environment to automate threat mitigation and safeguard critical healthcare infrastructure.
